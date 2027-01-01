@@ -18,7 +18,7 @@
 
 ## 使用
 
-将 `anytls.sh` 上传到服务器后执行：
+执行命令：
 
 ```sh
 bash <(wget -qO- https://raw.githubusercontent.com/iiop123/anytls_demo/refs/heads/main/anytls.sh)
