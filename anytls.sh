@@ -108,7 +108,7 @@ show_info() {
     echo "地址: $IP"
     echo "端口: $PORT"
     echo "密码: $PASS"
-    ok "链接: anytls://$PASS@$IP:$PORT/?insecure=1"
+    ok "链接: anytls://$PASS@$IP:$PORT/?insecure=1#Anytls-Server"
     warn "insecure=1 表示客户端不验证证书；记得放行 TCP $PORT"
 }
 
